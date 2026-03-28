@@ -1,0 +1,89 @@
+{
+  "info": {
+    "name": "PolizasAutoAPI",
+    "_postman_id": "12345-abcde-67890-fghij",
+    "description": "Pruebas de endpoints de API Seguros Lafise",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Catalogos - Clientes",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5219/api/catalogos/clientes",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5219",
+          "path": ["api", "catalogos", "clientes"]
+        }
+      }
+    },
+    {
+      "name": "Catalogos - Coberturas",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5219/api/catalogos/coberturas",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5219",
+          "path": ["api", "catalogos", "coberturas"]
+        }
+      }
+    },
+    {
+      "name": "Emitir Poliza",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"clienteId\": 1,\n  \"vehiculo\": {\n    \"placa\": \"M123456\",\n    \"marca\": \"Toyota\",\n    \"modelo\": \"Corolla\",\n    \"color\": \"Rojo\",\n    \"anio\": 2020,\n    \"valorComercial\": 15000\n  },\n  \"coberturasIds\": [1, 2]\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5219/api/polizas/emitir",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5219",
+          "path": ["api", "polizas", "emitir"]
+        }
+      }
+    },
+    {
+      "name": "Obtener Poliza por ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5219/api/polizas/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5219",
+          "path": ["api", "polizas", "1"]
+        }
+      }
+    },
+    {
+      "name": "Listar Polizas",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5219/api/polizas",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5219",
+          "path": ["api", "polizas"]
+        }
+      }
+    }
+  ]
+}

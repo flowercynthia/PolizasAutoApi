@@ -1,0 +1,23 @@
+# Carpetas de compilación
+bin/
+obj/
+
+# Configuración de Visual Studio
+.vs/
+
+# Archivos de usuario / temporales
+*.user
+*.suo
+*.log
+*.tmp
+*.Backup.*
+
+# Configuración local / entornos de desarrollo
+appsettings.Development.json
+
+# Archivos de backup de proyecto
+*.csproj.user
+*.csproj.Backup.*
+
+# Archivos HTTP locales de VS Code (opcional)
+*.http
